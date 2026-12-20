@@ -1,0 +1,104 @@
+Driver Pass Business Requirements  
+
+ 
+
+ 
+
+ 
+
+Business Overview: 
+
+ 
+
+      DriverPass is a driving training business that will help students succeed with their driving lessons, passing their DMV exams, and the owner Liam is responsible for taking initiative to make DriverPass operate more efficiently. He wants to be able to monitor students' progress, review reports, and make sure the services meet the students' needs. The company plans to offer practice tests and in-person driving tests so that students can gain knowledge and know that they’re studying the right material to prepare them for the real DMV test. 
+
+The purpose of the DriverPass system is to ensure that driving training and packages are easy to understand by improving student learning, and helping the business, instructors, vehicles, and help schedule appointments.  
+
+    2. The Business Problem 
+
+They need to create a better way to develop and manage training services and student information. Students should have access to practice tests, materials, and driving lessons to help them excel with the exam. Keeping track of the appointments, students, instructors, and vehicles manually could be a challenge because of scheduling issues and tracking student progression. 
+
+   3. Business Objectives For DriverPass  
+
+The main objective for Driver Pass is to help prepare students for the DMV exams by providing resources for them such as practice tests and online learning materials that they can use to help study.  
+
+Strengthen student driving education: Offering a combination of online elarning and and in-person driving instructions would help build better driving habits and know teh rules of the road as they take their real DMV exam. For example, students can start studying online and finding the right material, so they can apply that knowledge into the test.   
+
+Expanding training opportunities: Giving more students more opportunities would help pay off with taking practice exams and driving lessons that are available. An example could be when students are able to study at home and figure out when is the right time to take the test based on if they’re ready or not. 
+
+Improving customer service: Providing an easier and effective way for students to have access to online training services, managing their account information about their driving lesson. 
+
+Reducing scheduling conflicts- Scheduling or booking driving lessons, online tutoring sessions, vehicle availability would help reduce overlapping of scheduling and reservations booked. For example, the system can prevent a vehicle or instructor from being assigned two lessons scheduled at the exact same time. 
+
+ 
+
+Functional Requirements 
+
+User Account and Management:  
+
+Users should be able to create accounts, log ins, and update their personal contact and information of the lesson 
+
+Scheduling and Management Reporting: 
+
+The system shall  allow the students and the staff to book driving lessons without any conflicts with the instructor or vehicle while alerting the owner Liam to generate the reports on schedules and the performance of the student  
+
+Non-Functional Requirements 
+
+Performance and Reliability: 
+
+The system shall load up all of the pages and calendars within 2 seconds on the browsers while being able to maintain the runtime and data backups.  
+
+Adaptability and Security: 
+
+The system shall protect the student’s records when using the encrypted log ins so that no unauthorized users can’t access them. For example, preventing student from viewing others test scores or driving score or even modifying the reports that Liam made 
+
+ 
+
+Business Assumptions: 
+
+Reliable User Connectivity and Infrasturture: All end users across all roles such as  students, instructors, and administrators have internet access and a modern web browser on a desktop, tablet, or phone. 
+
+Basic Digital Literacy: Users know how to navigate a standard web portal, create accounts, reset passwords, and manage email/SMS notifications without needing live technical support. 
+
+Accurate Instructor Availability: Driving instructors will actively maintain and update their schedules in the portal to prevent double-bookings or missed lessons. 
+
+Third-Party API and Services: External tools such as payment gateways, examples could be perceived as PayPal, email/SMS notification services, and state DMV rule databases that have stable documentation and will remain operational during the integration process. 
+
+Business Limitations: 
+
+Web Browser Support Only: Browsers such as Chrome, Safari, or Firefox have been exclusively optimized for DriverPass. For example, when a user discovers a unsupported browser, it could lead to errors or dealing with scheduling issues. 
+
+Payments That Are Electronic Only: All of the lessons packages shall be paid through an online integrated system. An example could be when the system isn't able to generate cash, paper checks or card processing or any other offline payments that would require overrides from the admin. 
+
+Support For Business Hours: The hours are limited rather than being open 24 hours. When a student gets locked out of any account or forgets their information to log in, an automatic password would reset, and they can log in again.  
+
+Manual Permit Review: The students can upload their learners permit to the system, Liam the owner has to approve it just for security reasons and if you’re cleared you’re all set to take the tests and discover the online resources to help pass the DMV exam.  
+
+ 
+
+ 
+
+ 
+UML Diagrams 
+
+ 
+
+UML Use Case Diagram 
+
+ 
+
+
+ 
+
+ 
+
+    
+
+ 
+
+ 
+   
+
+       
+
+  
