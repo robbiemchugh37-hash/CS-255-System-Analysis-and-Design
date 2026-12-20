@@ -20,7 +20,10 @@ more details to support my answers such as last minute cancellations for the ins
 would make the system more reliable in a real-world operation perspective.
 
 4. Interpreting the Users Needs:
-I was able to analyze most of the goals for every stakeholder needs  
+I was able to analyze most of the goals for every stakeholder needs that were involved in DriverPass. An example could be when students need an easy way to schedule driving lessons, access exams and being able to track progress. The instructors would need to access the lesson schedules and the student information while the admin needs to manage the accounts, vehicles and reports. Being able to understand these needs helps design a a system that would support the clients needs.
+
+5. Approach with Designing Software:
+My approach with designing is to understand what DriverPass needs I would implement having the requirements, needs, the creation of system designs, and the functionality of the systems. For DriverPass, I used these approaches to design a centralized system that would allow students to practice for the exams, schedule driving lessons, and track their progress.      
 
 
  
